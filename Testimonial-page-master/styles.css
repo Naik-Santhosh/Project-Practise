@@ -1,0 +1,80 @@
+ *{
+    margin: 0px;
+    padding: 0px;
+ }     
+
+ body{
+    height: 100vh;
+    background-color: #FFFFFF;
+    font-family: Sora, serif;
+    padding: 5px;
+ }
+
+ .star {
+   border-radius: 50px;
+   border: none;
+   background-color: #F5C044;
+   padding: 10px;
+   margin: 20px 0 0 15px;
+   display: inline-block;
+ }
+
+ .reviewers{
+    font-size: 2.25rem;
+    margin: 15px;
+ }
+
+ .review-content{
+    font-size: 1.25rem;
+    margin: 15px;
+    color: #52525A;
+    line-height: 1.6;
+ }
+
+ .list {
+    list-style: none;
+    color: #52525A;
+ }
+
+ .list li {
+    font-size: 0.875rem;
+    position: relative;
+    padding: 5px;
+    margin-left: 30px;
+ }
+
+ .list li::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 4px;
+    width: 18px;
+    height: 18px;
+    background-image: url("resources/Done_ring_round_fill.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+
+ }
+
+
+ .google-review{
+   padding: 10px;
+   margin: 10px;
+
+ }
+
+.head-title{
+   margin: 5px;
+   font-size: 1.25rem;
+   color: #52525A;
+}
+
+.google-text{
+   margin: 5px;
+   font-size: 1rem;
+   color: #52525A;
+}
+
+git
+      
+    
